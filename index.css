@@ -1,0 +1,52 @@
+body{
+    overflow: hidden;
+}
+
+.seal{
+    position: relative;
+    width: 512px;
+    height: 512px;
+
+    pointer-events: none;
+}
+
+.seal .layer,
+.seal .mask {
+    position: absolute;
+    inset: 0;
+}
+
+.seal img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.mask img{
+    width: auto;
+    height: auto;
+}
+.mask img:hover{
+    transform: scale(1.4);
+}
+
+.seal img.shadow{
+    filter: brightness(0);
+}
+
+.seal .mask {
+    mask-image: radial-gradient(circle 64px at var(--x) var(--y), black 80%, transparent 100%);
+}
+
+.cursor-mask{
+    position: fixed;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    transform: translate(-50%, -50%);
+    left: var(--x, -9999px);
+    top: var(--y, -9999px);
+}
