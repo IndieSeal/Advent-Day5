@@ -1,16 +1,16 @@
 body{
-    overflow: hidden;
+    background-image: url('./imgs/IMG_3003.jpeg');
+    background-size: 100% 100%;
 }
 
 main{
     width: 100vw;
-
     height: 100vh;
     max-height: calc(100vh - 64px);
 
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;
 
     flex-direction: row;
 }
@@ -18,12 +18,14 @@ main{
 #information-box{
     display: flex;
     flex-direction: column;
-    padding: 32px;
+    padding: 16px;
     margin: 0 auto;
 
     border-radius: 25px;
 
     max-width: 50px;
+    max-height: calc(40dvh - 64px - 32px);
+    font-size: clamp(1rem, 2vw + 0.75rem, 1.25rem);
 
     background-color: #ffc857;
     color: black;
@@ -33,13 +35,20 @@ main{
     transition: 1s;
 
     pointer-events: none;
+
+    position: absolute;
+    bottom: 100%;
+    margin-bottom: 32px;
+    margin-top: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: max-content;
 }
 
 #information-box.active{
     opacity: 1;
-
-    max-width: 300px;
-    transform: translateY(-25vh);
+    max-width: min(500px, 70vw);
 }
 
 .cursor-area{
