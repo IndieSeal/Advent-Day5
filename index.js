@@ -47,7 +47,7 @@ const cursorAreas = [
     },
     {
         header: 'Pufferfish',
-        description: 'Ooh, he ate and caught it himself! It did hurt to bite tho D:',
+        description: 'Was harder to catch, and it did hurt to bite tho D:',
         top: 51,
         left: 53,
         width: 15,
@@ -55,8 +55,8 @@ const cursorAreas = [
         debugColor: 'blue'
     },
     {
-        header: 'Fishy',
-        description: 'Ooh, he ate and caught it himself!!! Be prouf of him :D',
+        header: 'Smol Fishy',
+        description: 'It was just learning how to swim... is my seal a psycho killer? it tried to run run away',
         top: 65,
         left: 65,
         width: 5,
